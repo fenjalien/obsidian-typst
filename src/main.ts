@@ -38,7 +38,7 @@ const DEFAULT_SETTINGS: TypstPluginSettings = {
     override_math: false,
     font_families: [],
     preamable: {
-        shared: "#set text(fill: white, size: SIZE)\n#set page(width: WIDTH, height: HEIGHT)",
+        shared: "#let foreground = if THEME == \"light\" { black } else { white }\n#set text(fill: white, size: SIZE)\n#set page(width: WIDTH, height: HEIGHT)",
         math: "#set page(margin: 0pt)\n#set align(horizon)",
         code: "#set page(margin: (y: 1em, x: 0pt))"
     },
