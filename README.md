@@ -54,6 +54,7 @@ The following are the default preambles, I highly recommend you check this on ea
 <summary>Shared</summary>
 
 ```
+#let foreground = if THEME == "light" { black } else { white }
 #set text(fill: white, size: SIZE)
 #set page(width: WIDTH, height: HEIGHT)
 ```
